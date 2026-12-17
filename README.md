@@ -9,4 +9,4 @@ ProcSpy uses a copy only when its signature matches the key built into the app a
 
 ## IP locations
 
-Releases named `geo-YYYY-MM` hold `procspy-geo.bin`, a compact file of where IP address ranges are and who owns their networks, with its signature. It is built from DB-IP's free Lite databases: IP Geolocation by [DB-IP](https://db-ip.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Coordinates are rounded to 0.1°; nothing else is changed.
+`geo/procspy-geo.bin` is a compact file of where IP address ranges are and who owns their networks, and `geo/procspy-geo.bin.sig` its ed25519 signature, in hex. ProcSpy downloads them once a day at most, like the catalogue, and uses a copy only when its signature matches. It is built from DB-IP's free Lite databases: IP Geolocation by [DB-IP](https://db-ip.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Coordinates are rounded to 0.1°; nothing else is changed. It is rebuilt each month, when DB-IP publishes new data.
