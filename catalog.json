@@ -1,0 +1,1546 @@
+{
+  "bundles": {},
+  "families": {
+    "Bluetooth": {
+      "symbol": "dot.radiowaves.left.and.right"
+    },
+    "Photos": {},
+    "Software Update": {},
+    "Sound": {
+      "symbol": "speaker.wave.2"
+    },
+    "Spotlight": {
+      "symbol": "magnifyingglass"
+    },
+    "Time Machine": {
+      "symbol": "clock.arrow.circlepath"
+    },
+    "Wi-Fi": {
+      "symbol": "wifi"
+    },
+    "iCloud": {
+      "symbol": "icloud"
+    }
+  },
+  "programs": {
+    "AEServer": {
+      "about": "\\- System\\-wide daemon which recevies incoming (remote) AppleEvents"
+    },
+    "AMPArtworkAgent": {
+      "about": "The artwork agent for Music.app, TV.app, and iOS/iPod device syncing"
+    },
+    "AMPDeviceDiscoveryAgent": {
+      "about": "The discovery service for managing iOS/iPod device discovery"
+    },
+    "AMPDevicesAgent": {
+      "about": "The devices agent for managing iOS/iPod device syncing"
+    },
+    "AMPLibraryAgent": {
+      "about": "Music library"
+    },
+    "AMPSystemPlayerAgent": {
+      "about": "The agent for MediaPlayer system player"
+    },
+    "APFSUserAgent": {
+      "about": "APFS new container observer"
+    },
+    "ARDAgent": {
+      "about": "Apple Remote Desktop Agent"
+    },
+    "ASPCarryLog": {
+      "about": "Daemon to collect NAND IO pattern on selected devices"
+    },
+    "AccessibilityUIServer": {
+      "about": "Accessibility panels"
+    },
+    "AccessibilityVisualsAgent": {
+      "about": "Display effects"
+    },
+    "Activity Monitor": {
+      "about": "Apple's process viewer"
+    },
+    "AddressBookSourceSync": {
+      "about": "Syncs Contacts data with servers"
+    },
+    "AirPlayUIAgent": {
+      "about": "AirPlay picker"
+    },
+    "AirPlayXPCHelper": {
+      "about": "AirPlay"
+    },
+    "AppSSOAgent": {
+      "about": "Single sign-on"
+    },
+    "AppleIDSettings": {
+      "about": "Apple Account in Settings"
+    },
+    "AppleQEMUGuestAgent": {
+      "about": "Implements support for QMP commands and events"
+    },
+    "AppleSpell": {
+      "about": "Spelling and grammar"
+    },
+    "AppleVNCServer": {
+      "about": "Listens for VNC connections from clients"
+    },
+    "AppleVirtualPlatformHIDBridge": {
+      "about": "Bridge HID services from a Virtualization host"
+    },
+    "AssetCache": {
+      "about": "Caching service"
+    },
+    "AssetCacheAgent": {
+      "about": "Caching service agent"
+    },
+    "AssetCacheLocatorService": {
+      "about": "Service to find local macOS Content Caches"
+    },
+    "AssetCacheManagerService": {
+      "about": "Service to manage macOS Content Caching"
+    },
+    "AssetCacheTetheratorService": {
+      "about": "Service to support Internet sharing with USB devices"
+    },
+    "AuthBrokerAgent": {
+      "about": "The proxy credential daemon"
+    },
+    "AutomationModeUI": {
+      "about": "Agent reflecting UI automation status"
+    },
+    "BTLEServer": {
+      "family": "Bluetooth"
+    },
+    "BackgroundTaskManagementAgent": {
+      "about": "User agent which manages notifications about background task processes"
+    },
+    "BiomeAgent": {
+      "about": "Biome operation graph execution launch agent"
+    },
+    "CFNetworkAgent": {
+      "about": "The network compatibility daemon"
+    },
+    "CSCSupportd": {
+      "about": "Core System Check Support daemon"
+    },
+    "CVMCompiler": {
+      "about": "Mac OS X Core Virtual Machine Compiler"
+    },
+    "CVMServer": {
+      "about": "Mac OS X Core Virtual Machine Server"
+    },
+    "Calendar": {
+      "about": "Calendar"
+    },
+    "CalendarAgentBookmarkMigrationService": {
+      "about": "Service for migrating persisted file bookmark data from a legacy agent to its replacement"
+    },
+    "CloudKeychainProxy": {
+      "family": "iCloud"
+    },
+    "CommCenter": {
+      "about": "Cellular and Continuity"
+    },
+    "ControlCenter": {
+      "about": "Control Center and menu bar extras"
+    },
+    "ControlStrip": {
+      "about": "Touch Bar Control Strip"
+    },
+    "CoreLocationAgent": {
+      "about": "Manages location authorization prompts"
+    },
+    "CrashReporterSupportHelper": {
+      "about": "Provides functionality in support of CrashReporterSupport"
+    },
+    "DataDetectorsLocalSources": {
+      "about": "DataDetectors user source content manager"
+    },
+    "DataDetectorsSourceAccess": {
+      "about": "DataDetectors sources utility"
+    },
+    "DictationIM": {
+      "about": "Implements system-wide Dictation and command & control"
+    },
+    "DiskUnmountWatcher": {
+      "about": "Watches for disk unmount and remove cached credentials"
+    },
+    "Dock": {
+      "about": "The Dock, Launchpad and Mission Control"
+    },
+    "FDERecoveryAgent": {
+      "about": "Full Disk Encryption Key Recovery Transmission Agent"
+    },
+    "Finder": {
+      "about": "Files and the desktop"
+    },
+    "FolderActionsDispatcher": {
+      "about": "Monitoring and settings daemon for Folder Actions"
+    },
+    "GSSCred": {
+      "about": "Manages GSS-API credentials"
+    },
+    "GamePolicyAgent": {
+      "about": "Assists gamepolicyd in user optimization of system performance for running game processes, manages UI elements"
+    },
+    "IOUIAgent": {
+      "about": "I/O User Interface Launch Agent"
+    },
+    "KernelEventAgent": {
+      "about": "Utility to provide user interface on behalf of the kernel"
+    },
+    "Keychain Circle Notification": {
+      "about": "Part of iCloud Keychain syncing"
+    },
+    "MIDIServer": {
+      "about": "Agent supporting CoreMIDI framework"
+    },
+    "MTLAssetUpgraderD": {
+      "about": "Metal asset upgrader daemon"
+    },
+    "Mail": {
+      "about": "Email"
+    },
+    "MenuBarAgent": {
+      "about": "A system service which provides menu bar functionality"
+    },
+    "Messages": {
+      "about": "Messages"
+    },
+    "ModelCatalogAgent": {
+      "about": "A daemon that stores base models and adapters"
+    },
+    "MotionTrackingAgent": {
+      "about": "Motion Tracking Launch Agent"
+    },
+    "Music": {
+      "about": "Music"
+    },
+    "NANDTaskScheduler": {
+      "about": "Daemon to periodically refresh data on NAND"
+    },
+    "NRDUpdated": {
+      "about": "The Network Recovery on Disk Update daemon"
+    },
+    "NVMeAgent": {
+      "about": "Agent for NVMe devices"
+    },
+    "NetAuthAgent": {
+      "about": "Shows dialogs on behalf of NetAuthSysAgent"
+    },
+    "NetAuthSysAgent": {
+      "about": "Mounts network shares"
+    },
+    "Notes": {
+      "about": "Notes"
+    },
+    "NotificationCenter": {
+      "about": "Notifications and widgets"
+    },
+    "OSDUIHelper": {
+      "about": "OSDFramework UI helper"
+    },
+    "PIPAgent": {
+      "about": "A system service which provides picture in picture functionality"
+    },
+    "PasswordService": {
+      "about": "Mac OS X Server Password Server daemon"
+    },
+    "PerfPowerServices": {
+      "about": "Manages structured log archives that enable retrieval of system power and performance data"
+    },
+    "PerfPowerServicesExtended": {
+      "about": "Manages structured log archives that enable retrieval of system power and performance data"
+    },
+    "Photos": {
+      "about": "Photos",
+      "family": "Photos"
+    },
+    "PlatformSSOUIAgent": {
+      "about": "Platform SSO User Interface Agent"
+    },
+    "Preview": {
+      "about": "Documents and images"
+    },
+    "PreviewShellMac": {
+      "about": "Xcode Previews agent"
+    },
+    "PrintUITool": {
+      "about": "A tool to perform privileged ui based operations on the printing system"
+    },
+    "ProtectedCloudKeySyncing": {
+      "about": "Part of ProtectedCloudKey subsystem"
+    },
+    "Python": {
+      "about": "Python"
+    },
+    "RFBEventHelperd": {
+      "about": "Screen Sharing app helper daemon"
+    },
+    "RemoteManagementAgent": {
+      "about": "Remote Management protocol agent"
+    },
+    "ReportCrash": {
+      "about": "Generates crash reports"
+    },
+    "ReportMemoryException": {
+      "about": "Generates memory usage diagnostic logs"
+    },
+    "ReportSystemMemory": {
+      "about": "Write jetsam event reports"
+    },
+    "SSInvitationAgent": {
+      "about": "Screen Sharing Invitation Agent"
+    },
+    "SWBBuildService": {
+      "about": "Runs the build"
+    },
+    "Safari": {
+      "about": "Web browser"
+    },
+    "Safari Web Content": {
+      "about": "A web page"
+    },
+    "ScreensharingAgent": {
+      "about": "Communicates with screensharingd to provide access to a user session"
+    },
+    "Script Menu": {
+      "about": "Menu bar application for running Scripts"
+    },
+    "SecurityAgent": {
+      "about": "Authorization Services Agent"
+    },
+    "ServicesUIAgent": {
+      "about": "Agent for displaying AppKit services"
+    },
+    "SidecarDisplayAgent": {
+      "about": "Sidecar Virtual Display Service"
+    },
+    "SoftwareUpdateNotificationManager": {
+      "family": "Software Update"
+    },
+    "SourceKitService": {
+      "about": "Code completion and indexing"
+    },
+    "SpeechDataInstallerd": {
+      "about": "Manages downloading of speech-related assets"
+    },
+    "Spotlight": {
+      "about": "Spotlight search",
+      "family": "Spotlight"
+    },
+    "SpotlightHelper": {
+      "about": "Spotlight Diagnostic Extension Helper"
+    },
+    "StatusKitAgent": {
+      "about": "Agent backing StatusKit framework"
+    },
+    "SubmitDiagInfo": {
+      "about": "Sends diagnostic information to Apple"
+    },
+    "System Settings": {
+      "about": "System Settings"
+    },
+    "SystemUIServer": {
+      "about": "Menu bar items"
+    },
+    "TMHelperAgent": {
+      "family": "Time Machine"
+    },
+    "Terminal": {
+      "about": "Command line"
+    },
+    "ThermalTrap": {
+      "about": "System application for presenting thermal warnings"
+    },
+    "Time Machine": {
+      "family": "Time Machine"
+    },
+    "TouchBarServer": {
+      "about": "Touch Bar render server"
+    },
+    "UASharedPasteboardProgressUI": {
+      "about": "Progress UI Service for Universal Clipboard"
+    },
+    "UASysAgent": {
+      "about": "A tool used by UnmountAssistant"
+    },
+    "UnmountAssistantAgent": {
+      "about": "Provides help when a disk can't be ejected"
+    },
+    "UserEventAgent": {
+      "about": "System events"
+    },
+    "UserPictureSyncAgent": {
+      "about": "Agent for synchronizing user picture between user record and Me card in Contacts"
+    },
+    "VDCAssistant": {
+      "about": "CoreMediaIO DAL Assistant Process"
+    },
+    "VNCPrivilegeProxy": {
+      "about": "Screen sharing server helper daemon"
+    },
+    "VTDecoderXPCService": {
+      "about": "Decodes video"
+    },
+    "VTEncoderXPCService": {
+      "about": "Encodes video"
+    },
+    "ValidUpdater": {
+      "about": "Update the valid database for revocation"
+    },
+    "WiFiAgent": {
+      "family": "Wi-Fi"
+    },
+    "WindowServer": {
+      "about": "Draws everything on screen",
+      "symbol": "display"
+    },
+    "XCBBuildService": {
+      "about": "Runs the build"
+    },
+    "XProtect": {
+      "about": "Utility for interacting with XProtect"
+    },
+    "Xcode": {
+      "about": "Apple's developer tool"
+    },
+    "accessoryaccessd": {
+      "about": "Accessory exclusive access management"
+    },
+    "accessorysensormgrd": {
+      "about": "Sensor scheduling and Exclave interaction daemon for AirPods and other Audio Accessories"
+    },
+    "accountsd": {
+      "about": "Your internet accounts"
+    },
+    "adprivacyd": {
+      "about": "Ad privacy settings"
+    },
+    "agentstored": {
+      "about": "A daemon that powers agent session"
+    },
+    "airportd": {
+      "about": "Wi-Fi",
+      "family": "Wi-Fi"
+    },
+    "akd": {
+      "about": "Apple Account sign-in"
+    },
+    "alwaysonexclavesd": {
+      "about": "Alwaysonexclavesd provides hosts for AlwaysOnExclaves"
+    },
+    "amfid": {
+      "about": "The mobile file integrity daemon"
+    },
+    "amsaccountsd": {
+      "about": "App Store accounts"
+    },
+    "amsengagementd": {
+      "about": "App Store messages"
+    },
+    "analyticsagent": {
+      "about": "Diagnostics and Usage"
+    },
+    "analyticsd": {
+      "about": "\"Diagnostics and Usage\""
+    },
+    "apfsd": {
+      "about": "APFS volume manager"
+    },
+    "appinstalld": {
+      "about": "MacOS IPA installation daemon"
+    },
+    "appleaccountd": {
+      "about": "Apple Account status"
+    },
+    "appledepthd": {
+      "about": "Depth estimation system management"
+    },
+    "appleeventsd": {
+      "about": "\\- System\\-wide daemon which coordinates AppleEvents activity on the system"
+    },
+    "applekeystored": {
+      "about": "Helper process for keybag management"
+    },
+    "appplaceholdersyncd": {
+      "about": "Agent which syncs app info between devices"
+    },
+    "appstoreagent": {
+      "about": "App Store updates"
+    },
+    "appstored": {
+      "about": "App Store support daemon"
+    },
+    "apsd": {
+      "about": "Apple Push Notification service daemon"
+    },
+    "arkitd": {
+      "about": "This line parsed for whatis database"
+    },
+    "aslmanager": {
+      "about": "Apple System Log data life-cycle manager"
+    },
+    "asr": {
+      "about": "Apple Software Restore; copy volumes (e.g. from disk images)"
+    },
+    "assessmentagent": {
+      "about": "Assessment Mode's coordination agent"
+    },
+    "assetsubscriptiond": {
+      "about": "Initiates downloads of required files based on the current system configuration"
+    },
+    "assistant_cdmd": {
+      "about": "Daemon handles Natural Langauge Understanding tasks for Siri and other internal Apple teams"
+    },
+    "assistantd": {
+      "about": "Siri"
+    },
+    "atrun": {
+      "about": "Run jobs queued for later execution"
+    },
+    "audioaccessoryd": {
+      "about": "AirPods and headphones",
+      "family": "Sound"
+    },
+    "audioanalyticsd": {
+      "about": "Audio Diagnostics and Usage Reporting"
+    },
+    "audiomxd": {
+      "family": "Sound"
+    },
+    "auditd": {
+      "about": "Audit log management daemon"
+    },
+    "authorizationhost": {
+      "about": "Authorization Services component"
+    },
+    "autofsd": {
+      "about": "Daemon to update autofs mounts on network changes"
+    },
+    "automationmode-writer": {
+      "about": "Daemon entitled to enable or disable UI automation"
+    },
+    "automountd": {
+      "about": "Automatic mount / unmount daemon for autofs"
+    },
+    "avbdeviced": {
+      "about": "Peristent entity management for AVB"
+    },
+    "backgroundtaskmanagementd": {
+      "about": "Daemon which manages policy for background task processes and login items"
+    },
+    "backupd": {
+      "about": "Time Machine backups",
+      "family": "Time Machine"
+    },
+    "backupd-helper": {
+      "about": "Starts Time Machine backups",
+      "family": "Time Machine"
+    },
+    "bash": {
+      "about": "Command shell",
+      "symbol": "chevron.right"
+    },
+    "betaenrollmentagent": {
+      "about": "A background user agent for Seeding.framework"
+    },
+    "betaenrollmentd": {
+      "about": "A background daemon for Seeding.framework"
+    },
+    "biomed": {
+      "about": "Biome operation graph execution daemon"
+    },
+    "biomesyncd": {
+      "about": "Data synchronization daemon"
+    },
+    "bird": {
+      "about": "iCloud Drive",
+      "family": "iCloud"
+    },
+    "bluetoothd": {
+      "about": "Bluetooth",
+      "family": "Bluetooth"
+    },
+    "bootinstalld": {
+      "about": "MacOS boot-time installation daemon"
+    },
+    "bootpd": {
+      "about": "DHCP/BOOTP"
+    },
+    "calaccessd": {
+      "about": "Calendar access"
+    },
+    "callservicesd": {
+      "about": "Calls"
+    },
+    "captiveagent": {
+      "about": "Daemon to detect and process captive networks"
+    },
+    "cargo": {
+      "about": "Rust build tool",
+      "symbol": "hammer"
+    },
+    "cfprefsd": {
+      "about": "App preferences"
+    },
+    "ciphermld": {
+      "about": "Daemon that supports PIR/PEC workflow"
+    },
+    "ckdiscretionaryd": {
+      "about": "\"CloudKit Discretionary Daemon\""
+    },
+    "cksharingmanagementd": {
+      "about": "This is the system daemon backing the CloudKit Sharing Participant Management feature"
+    },
+    "clang": {
+      "about": "C and Objective-C compiler",
+      "symbol": "hammer"
+    },
+    "clocksyncd": {
+      "about": "Clock management and interface for time synchronization related features such as the Precision Time Protocol and USB SSAM"
+    },
+    "cloudd": {
+      "about": "iCloud sync",
+      "family": "iCloud"
+    },
+    "cloudphotod": {
+      "about": "The macOS iCloud Photos agent"
+    },
+    "com.apple.WebKit.GPU": {
+      "about": "Graphics for web pages"
+    },
+    "com.apple.WebKit.Networking": {
+      "about": "Network for web pages"
+    },
+    "com.apple.WebKit.WebContent": {
+      "about": "A web page"
+    },
+    "com.apple.cmio.registerassistantservice": {
+      "about": "CoreMediaIO DAL Registration Assistant Service"
+    },
+    "com.apple.ifdreader": {
+      "about": "SmartCard reader daemon"
+    },
+    "com.apple.speech.speechsynthesisd": {
+      "about": "Centralized text-to-speech process for generating speech output"
+    },
+    "com.docker.backend": {
+      "about": "Docker"
+    },
+    "companiond": {
+      "about": "Companion Services Daemon"
+    },
+    "configd": {
+      "about": "Network configuration"
+    },
+    "configureLocalKDC": {
+      "about": "Generate a LocalKDC"
+    },
+    "contactsd": {
+      "about": "Contacts"
+    },
+    "containermanagerd": {
+      "about": "Application and plug-in containerization management daemon"
+    },
+    "containermanagerd_system": {
+      "about": "System container directory management daemon"
+    },
+    "coreaudiod": {
+      "about": "Sound",
+      "family": "Sound"
+    },
+    "coreautha": {
+      "about": "LocalAuthentication user interface agent"
+    },
+    "coreauthd": {
+      "about": "LocalAuthentication daemon and agent"
+    },
+    "corebrightnessd": {
+      "about": "Display brightness"
+    },
+    "coredatad": {
+      "about": "Coredatad handles CloudKit syncing for clients of Core Data + CloudKit"
+    },
+    "coreidvd": {
+      "about": "Manages identity verification operations. This executable cannot be used directly by the user"
+    },
+    "coreservicesd": {
+      "about": "Core services"
+    },
+    "corespotlightd": {
+      "about": "App content for Spotlight",
+      "family": "Spotlight"
+    },
+    "corestoraged": {
+      "about": "CoreStorage volume manager"
+    },
+    "coresymbolicationd": {
+      "about": "Daemon to manage debug symbols cache"
+    },
+    "countryd": {
+      "about": "Listens for country-level information and makes that available to users of RegulatoryDomain.framework"
+    },
+    "cron": {
+      "about": "Daemon to execute scheduled commands (Vixie Cron)"
+    },
+    "cryptexd": {
+      "about": "Cryptex management daemon"
+    },
+    "csrutil": {
+      "about": "Configure system security policies"
+    },
+    "ctkahp": {
+      "about": "SmartCard Agent"
+    },
+    "ctkbind": {
+      "about": "SmartCard pairing tool"
+    },
+    "ctkd": {
+      "about": "SmartCard daemon/agent"
+    },
+    "cups-lpd": {
+      "about": "Receive print jobs and report printer status to lpd clients (deprecated)"
+    },
+    "cupsd": {
+      "about": "Cups scheduler"
+    },
+    "dataaccessd": {
+      "about": "Calendar sync process"
+    },
+    "deleted": {
+      "about": "The purgeable space / cache management daemon"
+    },
+    "dhcp6d": {
+      "about": "Stateless DHCPv6 server"
+    },
+    "diagnosticd": {
+      "about": "Unified logging system diagnostic daemon"
+    },
+    "diagnosticextensionsd": {
+      "about": "A background daemon for diagnostics gathering"
+    },
+    "diagnostics_agent": {
+      "about": "Triggers log submission"
+    },
+    "diagnosticservicesd": {
+      "about": "Provide support for reporting analytics and diagnostics"
+    },
+    "diagnosticspushd": {
+      "about": "A background daemon for Diagnostics push notifications"
+    },
+    "digest-service": {
+      "about": "Handles server side authentication of digest protocols in the GSS-API suite"
+    },
+    "dirhelper": {
+      "about": "Helper for special directory creation"
+    },
+    "diskarbitrationd": {
+      "about": "Disks and volumes"
+    },
+    "diskimagesiod": {
+      "about": "Handles I/O for disk images"
+    },
+    "diskmanagementstartup": {
+      "about": "DiskManagement.framework helper tool"
+    },
+    "distnoted": {
+      "about": "Notifications between apps"
+    },
+    "docker": {
+      "about": "Docker"
+    },
+    "donotdisturbd": {
+      "about": "Do dot disturb daemon"
+    },
+    "doubleagentd": {
+      "about": "A daemon for parsing AppleDouble files in userspace"
+    },
+    "dtfetchsymbolsd": {
+      "about": "DT Remote service for copying symbol cache files from device to host"
+    },
+    "dynamic_pager": {
+      "about": "Swap configuration daemon"
+    },
+    "eapolcfg_auth": {
+      "about": "A launch-on-demand daemon used to configure EAP over LAN (EAPOL)"
+    },
+    "ecosystemagent": {
+      "about": "Displays information to the current user on behalf of ecosystemd"
+    },
+    "ecosystemanalyticsd": {
+      "about": "Analyzes which frameworks and APIs are used by 3rd party applications"
+    },
+    "ecosystemd": {
+      "about": "Collects information surrounding targeted events and triggers responses within the system"
+    },
+    "eligibilityd": {
+      "about": "Eligibilityd - computes feature availability"
+    },
+    "endpointsecurityd": {
+      "about": "Daemon that manages user space components of the EndpointSecurity (ES) subsystem"
+    },
+    "enhancedloggingd": {
+      "about": "A background daemon for Enhanced Logging"
+    },
+    "feedbackd": {
+      "about": "A background daemon for feedback gathering"
+    },
+    "filecoordinationd": {
+      "about": "System-wide file access coordination"
+    },
+    "filederivatived": {
+      "about": "Extract text index information"
+    },
+    "fileproviderd": {
+      "about": "Cloud file providers",
+      "family": "iCloud"
+    },
+    "financed": {
+      "about": "Apple Pay & Wallet daemon"
+    },
+    "findmybeaconingd": {
+      "about": "Daemon to manage local Mac FindMy beaconing"
+    },
+    "findmydevice-user-agent": {
+      "about": "Find My Mac user agent"
+    },
+    "findmydeviced": {
+      "about": "Find My Mac daemon"
+    },
+    "findmylocateagent": {
+      "about": "User agent for the Find My subsystem"
+    },
+    "fish": {
+      "about": "Command shell",
+      "symbol": "chevron.right"
+    },
+    "fontd": {
+      "about": "Fonts"
+    },
+    "fontmover": {
+      "about": "Mac OS X system font mover"
+    },
+    "fontworker": {
+      "about": "Mac OS X system font registration and validation daemon"
+    },
+    "fseventsd": {
+      "about": "File change events"
+    },
+    "fskit_agent": {
+      "about": "FSKit 3rd party extension support agent"
+    },
+    "fskitd": {
+      "about": "FSKit mount manager and mount support"
+    },
+    "ftp-proxy": {
+      "about": "Internet File Transfer Protocol proxy server"
+    },
+    "gamepolicyd": {
+      "about": "Optimizes system performance for running game processes"
+    },
+    "generativeexperiencesd": {
+      "about": "A daemon that powers generative experience"
+    },
+    "getty": {
+      "about": "Set terminal mode"
+    },
+    "git": {
+      "about": "Version control"
+    },
+    "gputoolsserviced": {
+      "about": "Provides services for the GPU Debugger"
+    },
+    "gssd": {
+      "about": "Generic Security Services Daemon"
+    },
+    "hdiejectd": {
+      "about": "Disk image management daemon"
+    },
+    "hidd": {
+      "about": "Keyboard, mouse and trackpad"
+    },
+    "historicalaudiod": {
+      "about": "Historicalaudiod is a daemon used for Core Audio related purposes"
+    },
+    "homed": {
+      "about": "Home services daemon"
+    },
+    "httpd-wrapper": {
+      "about": "Wrapper script for httpd web server"
+    },
+    "hybridsearchd": {
+      "about": "A daemon that powers on-device search"
+    },
+    "iCloudNotificationAgent": {
+      "family": "iCloud"
+    },
+    "iOSScreenCaptureAssistant": {
+      "about": "CoreMediaIO DAL Assistant Process"
+    },
+    "icdd": {
+      "about": "\"ImageCapture Discovery Daemon\""
+    },
+    "iconservicesagent": {
+      "about": "App icons"
+    },
+    "iconservicesd": {
+      "about": "Deamon responsible for managing the shared icon cache"
+    },
+    "identityservicesd": {
+      "about": "iMessage and FaceTime identity"
+    },
+    "ifcstart": {
+      "about": "Rebuilds international data caches"
+    },
+    "imagent": {
+      "about": "Messages"
+    },
+    "inputanalyticsd": {
+      "about": "\"User Input Diagnostics and Usage\""
+    },
+    "installd": {
+      "about": "MacOS software installation daemon"
+    },
+    "installerauthagent": {
+      "about": "\"macOS installation\""
+    },
+    "intelligencecontextd": {
+      "about": "This is a daemon that retrieves contextual information from various sources"
+    },
+    "intelligenceflowd": {
+      "about": "A daemon that manages sessions for intelligence services"
+    },
+    "intelligenceplatformd": {
+      "about": "A daemon that analyzes content on the device to build and query a general purpose knowledge graph"
+    },
+    "intelligencetasksd": {
+      "about": "Apple Intelligence platform tasks"
+    },
+    "intelligentroutingd": {
+      "about": "A daemon that provides recommendations based on history patterns"
+    },
+    "ionodecache": {
+      "about": "IOKit node caching daemon"
+    },
+    "ioupsd": {
+      "about": "Daemon to track UPS state"
+    },
+    "java": {
+      "about": "Java"
+    },
+    "kadmind": {
+      "about": "\"server for administrative access to Kerberos database\""
+    },
+    "kcm": {
+      "about": "Process-based credential cache for Kerberos tickets"
+    },
+    "kcproxy": {
+      "about": "Keychain Proxy"
+    },
+    "kdc": {
+      "about": "Kerberos 5 server"
+    },
+    "kdumpd": {
+      "about": "Mac OS X remote kernel core dump server"
+    },
+    "kernel_task": {
+      "about": "Drivers, networking and heat control",
+      "symbol": "cpu"
+    },
+    "kernelmanagerd": {
+      "about": "Kernel extensions"
+    },
+    "kextd": {
+      "about": "Kernel extensions"
+    },
+    "knowledge-agent": {
+      "about": "On-device knowledge"
+    },
+    "knowledgeconstructiond": {
+      "about": "A daemon that analyzes content on the device to build a general purpose knowledge graph"
+    },
+    "kpasswdd": {
+      "about": "Kerberos 5 password changing server"
+    },
+    "kuncd": {
+      "about": "The Kernel User Notification Center daemon"
+    },
+    "launchd": {
+      "about": "Starts everything else",
+      "symbol": "gearshape"
+    },
+    "ld": {
+      "about": "Links compiled code",
+      "symbol": "hammer"
+    },
+    "linkd": {
+      "about": "Daemon that handles interaction with applications via their App Intents interfaces"
+    },
+    "liquiddetectiond": {
+      "about": "Liquid Detection and Corrosion Mitigation Daemon"
+    },
+    "locate.updatedb": {
+      "about": "Update locate database"
+    },
+    "locationd": {
+      "about": "Location"
+    },
+    "logd": {
+      "about": "System log"
+    },
+    "logd_helper": {
+      "about": "Unified logging system daemon helper"
+    },
+    "logd_reporter": {
+      "about": "Unified logging system reporter daemon"
+    },
+    "login": {
+      "symbol": "chevron.right"
+    },
+    "loginitemregisterd": {
+      "about": "Login Item Registration Daemon"
+    },
+    "loginwindow": {
+      "about": "Your login session"
+    },
+    "logkextloadsd": {
+      "about": "Logs information about the kexts that get loaded"
+    },
+    "lsd": {
+      "about": "Launch Services"
+    },
+    "mDNSResponder": {
+      "about": "Finds devices and names on the network"
+    },
+    "mDNSResponderHelper": {
+      "about": "MDNS privilege separation helper  \\\" Name Description for whatis database"
+    },
+    "managedappdistributionagent": {
+      "about": "MacOS managed app distribution agent"
+    },
+    "managedappdistributiond": {
+      "about": "MacOS managed app distribution daemon"
+    },
+    "managedeventsd": {
+      "about": "Device Management Endpoint Security client daemon"
+    },
+    "mapspushd": {
+      "about": "Maps application services daemon"
+    },
+    "mbbackgrounduseragent": {
+      "about": "Helper for the Setup Assistant application"
+    },
+    "mbfloagent": {
+      "about": "Helper for the Setup Assistant application"
+    },
+    "mbsystemadministration": {
+      "about": "Helper for the Setup Assistant application"
+    },
+    "mbuseragent": {
+      "about": "Helper for the Setup Assistant application"
+    },
+    "mbusertrampoline": {
+      "about": "Helper for the Setup Assistant application"
+    },
+    "mdbulkimport": {
+      "about": "Imports files into Spotlight",
+      "family": "Spotlight"
+    },
+    "mdmclient": {
+      "about": "MDM (Mobile Device Management) client"
+    },
+    "mds": {
+      "about": "Spotlight metadata server",
+      "family": "Spotlight"
+    },
+    "mds_stores": {
+      "about": "Spotlight index storage",
+      "family": "Spotlight"
+    },
+    "mdsync": {
+      "family": "Spotlight"
+    },
+    "mdworker": {
+      "about": "Reads files for Spotlight",
+      "family": "Spotlight"
+    },
+    "mdworker_shared": {
+      "about": "Reads files for Spotlight",
+      "family": "Spotlight"
+    },
+    "mediaanalysisd": {
+      "about": "Analyses photos and videos",
+      "family": "Photos"
+    },
+    "mediacontinuityd": {
+      "about": "MacOS daemon to support continuity features"
+    },
+    "metrickitd": {
+      "about": "Manages processing and vending of structured app specific metrics through MetricKit"
+    },
+    "micactivityd": {
+      "about": "Micactivityd is a daemon used for Core Audio related purposes"
+    },
+    "microstackshot": {
+      "about": "Aggregates microstackshot call graphs"
+    },
+    "milod": {
+      "about": "A daemon that provides MicroLocation services"
+    },
+    "mmaintenanced": {
+      "about": "Daemon for managing kernel and runtime parameters"
+    },
+    "modelcatalogd": {
+      "about": "A daemon that stores base models and adapters"
+    },
+    "modelmanagerd": {
+      "about": "Model Management Daemon"
+    },
+    "mount_nfs": {
+      "about": "Mount NFS file systems"
+    },
+    "mstreamd": {
+      "about": "The macOS photo stream agent"
+    },
+    "naturallanguaged": {
+      "about": "System post editing daemon"
+    },
+    "navd": {
+      "about": "Time to Leave Daemon"
+    },
+    "neagent": {
+      "about": "Host process for Network Extension plugins"
+    },
+    "nearbyd": {
+      "about": "The proximity daemon"
+    },
+    "nehelper": {
+      "about": "Helper daemon for the Network Extension framework"
+    },
+    "nesessionmanager": {
+      "about": "Daemon responsible for running and managing Network Extension sessions"
+    },
+    "netbiosd": {
+      "about": "NetBIOS protocol daemon"
+    },
+    "networkserviceproxy": {
+      "about": "Transparent network proxy for Apple system services"
+    },
+    "newsyslog": {
+      "about": "Maintain system log files to manageable sizes"
+    },
+    "nfcd": {
+      "about": "NearField daemon"
+    },
+    "nlcd": {
+      "about": "Network Link Conditioner daemon"
+    },
+    "node": {
+      "about": "JavaScript runtime"
+    },
+    "notifyd": {
+      "about": "System notifications"
+    },
+    "nsurlsessiond": {
+      "about": "Background downloads"
+    },
+    "ocspd": {
+      "about": "OCSP and CRL Daemon"
+    },
+    "odproxyd": {
+      "about": "OpenDirectory proxy daemon"
+    },
+    "opendirectoryd": {
+      "about": "Users and groups"
+    },
+    "osanalyticshelper": {
+      "about": "Helper process for analytics and diagnostics"
+    },
+    "ospredictiond": {
+      "about": "Daemon that predicts OS conditions"
+    },
+    "otherbsd": {
+      "about": "Other Bootstrapper Daemon"
+    },
+    "parsec-fbf": {
+      "about": "Support daemon for Siri Search analytics"
+    },
+    "parsecd": {
+      "about": "Support daemon for Siri Search"
+    },
+    "passd": {
+      "about": "Apple Pay & Wallet daemon"
+    },
+    "pboard": {
+      "about": "Pasteboard server"
+    },
+    "pbs": {
+      "about": "General helper tool"
+    },
+    "pfctl": {
+      "about": "\"control the packet filter (PF) and network address translation (NAT) device\""
+    },
+    "pfd": {
+      "about": "Daemon for network firewall and Internet sharing configuration"
+    },
+    "photoanalysisd": {
+      "about": "Finds people and scenes in Photos",
+      "family": "Photos"
+    },
+    "photolibraryd": {
+      "about": "Photos library",
+      "family": "Photos"
+    },
+    "pkd": {
+      "about": "Management and supervision daemon for plug-in services"
+    },
+    "pkreporter": {
+      "about": "Inventories and reports PlugIn state"
+    },
+    "powerd": {
+      "about": "Power and sleep"
+    },
+    "powerlogHelperd": {
+      "about": "Supports Battery Usage UI in System Preferences"
+    },
+    "previewsd": {
+      "about": "Xcode Previews daemon"
+    },
+    "printtool": {
+      "about": "A tool to configure the printing system"
+    },
+    "privatecloudcomputed": {
+      "about": "Private cloud compute offload daemon"
+    },
+    "proactiveeventtrackerd": {
+      "about": "A process triggered by a daily XPC activity to transform and upload metrics stored in the aggregate state file"
+    },
+    "progressd": {
+      "about": "The macOS ClassKit sync agent"
+    },
+    "python3": {
+      "about": "Python"
+    },
+    "racoon": {
+      "about": "IKE (ISAKMP/Oakley) key management daemon"
+    },
+    "rapportd": {
+      "about": "Nearby devices"
+    },
+    "rcd": {
+      "about": "Remote control daemon"
+    },
+    "relatived": {
+      "about": "Relative Motion daemon"
+    },
+    "remindd": {
+      "about": "Reminders sync"
+    },
+    "remoted": {
+      "about": "Remote Service Discovery daemon"
+    },
+    "remotemanagementd": {
+      "about": "Remote Management protocol daemon"
+    },
+    "replayd": {
+      "about": "MacOS daemon to support ReplayKit on macOS"
+    },
+    "replicatord": {
+      "about": "Remote widget sync daemon"
+    },
+    "retimerd": {
+      "about": "Apple Type-C Retimer daemon"
+    },
+    "reversetemplated": {
+      "about": "Daemon that processes user content in order to detect events"
+    },
+    "revisiond": {
+      "about": "Storage manager for document revisions"
+    },
+    "routined": {
+      "about": "A daemon that learns the historical location patterns of a user"
+    },
+    "rpc.lockd": {
+      "about": "NFS file locking daemon"
+    },
+    "rpc.statd": {
+      "about": "Host status monitoring daemon"
+    },
+    "rpcbind": {
+      "about": "Portmap"
+    },
+    "rpcsvchost": {
+      "about": "Hosting environment for DCE/RPC services"
+    },
+    "rtcreportingd": {
+      "about": "\"Diagnostics and Usage Reporting\""
+    },
+    "ruby": {
+      "about": "Ruby"
+    },
+    "runningboardd": {
+      "about": "Keeps track of running apps"
+    },
+    "rustc": {
+      "about": "Rust compiler",
+      "symbol": "hammer"
+    },
+    "sandboxd": {
+      "about": "App sandbox"
+    },
+    "screensharingd": {
+      "about": "Listens for VNC connections from clients"
+    },
+    "scsid": {
+      "about": "SCSI subsystem daemon"
+    },
+    "secd": {
+      "about": "Keychain sync"
+    },
+    "secinitd": {
+      "about": "The security policy initialization daemon"
+    },
+    "securityd": {
+      "about": "Keychain and security"
+    },
+    "securityd_system": {
+      "about": "System keychain agent"
+    },
+    "seld": {
+      "about": "Secure element manager daemon"
+    },
+    "sh": {
+      "symbol": "chevron.right"
+    },
+    "sharedfilelistd": {
+      "about": "User agent which manages lists of file system items"
+    },
+    "sharingd": {
+      "about": "AirDrop and Handoff"
+    },
+    "signpost_reporter": {
+      "about": "Report telemetry on intervals instrumented with os_signpost to Apple"
+    },
+    "siriactionsd": {
+      "about": "Daemon for the Shortcuts application"
+    },
+    "slapd": {
+      "about": "Stand-alone LDAP Daemon"
+    },
+    "smb-sync-preferences": {
+      "about": "Synchronize SMB server preferences"
+    },
+    "smd": {
+      "about": "ServiceManagement framework daemon"
+    },
+    "sntpd": {
+      "about": "Very Simple Network Time Protocol server daemon"
+    },
+    "sociallayerd": {
+      "about": "Vends privacy-sensitive social UI for display throughout the system"
+    },
+    "socketfilterfw": {
+      "about": "Application Firewall daemon"
+    },
+    "softwareupdated": {
+      "about": "Software updates",
+      "family": "Software Update"
+    },
+    "spinandd": {
+      "about": "Daemon to store data on dedicated SPI NAND"
+    },
+    "spindump": {
+      "about": "Profile entire system during a time interval"
+    },
+    "ssh": {
+      "about": "Secure shell connection"
+    },
+    "ssh-agent": {
+      "about": "OpenSSH authentication agent"
+    },
+    "sshd": {
+      "about": "Secure shell server"
+    },
+    "storagekitd": {
+      "about": "Helper for the StorageKit framework"
+    },
+    "storeassetd": {
+      "about": "App Store downloads"
+    },
+    "storekitagent": {
+      "about": "StoreKit support agent"
+    },
+    "studentd": {
+      "about": "Classroom's student control agent"
+    },
+    "suggestd": {
+      "about": "Suggestions"
+    },
+    "suhelperd": {
+      "about": "Helper daemon for softwareupdate - no user initiated interface"
+    },
+    "swcd": {
+      "about": "Shared Web Credentials Daemon"
+    },
+    "swd": {
+      "about": "Tool used to debug Sleep Wake failures"
+    },
+    "swift-frontend": {
+      "about": "Swift compiler",
+      "symbol": "hammer"
+    },
+    "swiftuitraced": {
+      "about": "Collects tracepoints from SwiftUI"
+    },
+    "symptomsd": {
+      "about": "Network diagnostics"
+    },
+    "symptomsd-distributed": {
+      "about": "Symptom Framework service daemon"
+    },
+    "syncdefaultsd": {
+      "about": "\"NSUbiquitousKeyValueStore\""
+    },
+    "sysdiagnose_helper": {
+      "about": "Performs critical operations for sysdiagnose"
+    },
+    "sysdiagnosed": {
+      "about": "Launchd daemon for the sysdiagnose cli tool"
+    },
+    "sysextd": {
+      "about": "System extension manager"
+    },
+    "syslogd": {
+      "about": "Apple System Log server"
+    },
+    "sysmond": {
+      "about": "System monitor daemon"
+    },
+    "syspolicyd": {
+      "about": "Gatekeeper checks"
+    },
+    "system_installd": {
+      "about": "MacOS software installation daemon"
+    },
+    "systemkeychain": {
+      "about": "Creates system keychains and allows keychains to unlock keychains"
+    },
+    "systemstats": {
+      "about": "Summarize system stats"
+    },
+    "talagentd": {
+      "about": "Helper agent for application lifecycle features"
+    },
+    "taskgated": {
+      "about": "Task_for_pid access control daemon"
+    },
+    "tccd": {
+      "about": "Privacy permissions"
+    },
+    "textcomposerd": {
+      "about": "A daemon that powers a variety of generative experience(s)"
+    },
+    "textunderstandingd": {
+      "about": "A daemon that powers Text Understanding"
+    },
+    "tftpd": {
+      "about": "Internet Trivial File Transfer Protocol server"
+    },
+    "thermalmonitord": {
+      "about": "Temperature"
+    },
+    "timed": {
+      "about": "Time synchronization daemon"
+    },
+    "timemachinehelper": {
+      "about": "TimeMachine Diagnostic Extension Helper"
+    },
+    "tmp_cleaner": {
+      "about": "Remove old content from /tmp"
+    },
+    "toolkitd": {
+      "about": "Daemon for indexing various actions types across the system into the ToolKit database"
+    },
+    "translationd": {
+      "about": "Daemon that enables Translation features"
+    },
+    "transparencyStaticKey": {
+      "about": "The transparency static key pinning daemon"
+    },
+    "true": {
+      "about": "Return true value"
+    },
+    "trustd": {
+      "about": "Checks certificates"
+    },
+    "trustdFileHelper": {
+      "about": "Daemon that helps trustd with files"
+    },
+    "trustevaluationagent": {
+      "about": "LaunchAgent that performs trust evaluations"
+    },
+    "tvremoted": {
+      "about": "Apple TV Remote services daemon"
+    },
+    "uarpd": {
+      "about": "Manage UARP devices"
+    },
+    "uarphidd": {
+      "about": "Manage UARP ecosystem for HID accessories"
+    },
+    "uarppersonalizationd": {
+      "about": "Personalize firmware in UARP SuperBinaries for all Tatsu audiences"
+    },
+    "usbaudiod": {
+      "about": "Usbaudiod is a system daemon that runs the USB audio driver"
+    },
+    "usbd": {
+      "about": "USB"
+    },
+    "usbmuxd": {
+      "about": "IOS communications daemon"
+    },
+    "usbnotificationagent": {
+      "about": "Agent to detect accessory issues and present a notification to the active user"
+    },
+    "usbpowerd": {
+      "about": "Daemon to detect and manage Apple Extra Power Protocol for USB devices"
+    },
+    "userauthd": {
+      "about": "User Authentication Daemon"
+    },
+    "usernoted": {
+      "about": "Notification Center daemon"
+    },
+    "uucico": {
+      "about": "UUCP file transfer daemon"
+    },
+    "vsdbutil": {
+      "about": "Manipulates the volume status DB"
+    },
+    "warmd_agent": {
+      "about": "General helper tool"
+    },
+    "watchdogd": {
+      "about": "Restarts stuck services"
+    },
+    "watchlistd": {
+      "about": "Support daemon for Apple TV app"
+    },
+    "wifiFirmwareLoader": {
+      "about": "Load wifi firmware to chip"
+    },
+    "wifip2pd": {
+      "family": "Wi-Fi"
+    },
+    "wifivelocityd": {
+      "about": "Launchd daemon for the WiFiVelocity framework"
+    },
+    "zsh": {
+      "about": "Command shell",
+      "symbol": "chevron.right"
+    }
+  },
+  "schema": 1,
+  "serial": 2
+}
